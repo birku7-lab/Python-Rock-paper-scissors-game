@@ -1,0 +1,6 @@
+{
+  "name": "Rock Paper Scissors in Python",
+  "description": "A simple, clean Python Rock Paper Scissors game paired with an interactive browser preview and live console simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
